@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gabriella Bass - Resume</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@900&family=Space+Grotesk:wght@300;700&display=swap');
+        
+        @page {
+            size: letter;
+            margin: 0.75in;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background: #ffffff;
+            color: #2a2a2a;
+            padding: 0;
+            margin: 0;
+            line-height: 1.6;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+        
+        .container {
+            max-width: 8.5in;
+            margin: 0 auto;
+            padding: 0;
+        }
+        
+        .header {
+            margin-bottom: 35px;
+            padding-bottom: 25px;
+            border-bottom: none;
+            text-align: center;
+            position: relative;
+        }
+        
+        .header::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: #000;
+        }
+        
+        .name {
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            font-weight: 900;
+            letter-spacing: 2px;
+            margin-bottom: 5px;
+            color: #000;
+        }
+        
+        .contact {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            font-size: 12px;
+            color: #555;
+            font-weight: 700;
+            margin-bottom: 20px;
+            justify-content: center;
+        }
+        
+        .bio {
+            font-size: 14px;
+            line-height: 1.7;
+            color: #333;
+            font-weight: 300;
+            text-align: left;
+        }
+        
+        .section {
+            margin-bottom: 35px;
+            page-break-inside: avoid;
+        }
+        
+        .section-title {
+            font-size: 15px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            color: #000;
+            position: relative;
+            padding-bottom: 8px;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100px;
+            height: 1px;
+            background: #000;
+        }
+        
+        .job {
+            margin-bottom: 25px;
+            page-break-inside: avoid;
+        }
+        
+        .position {
+            font-size: 13px;
+            font-weight: 700;
+            color: #000;
+            margin-bottom: 3px;
+        }
+        
+        .company-line {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 8px;
+            gap: 20px;
+        }
+        
+        .company {
+            font-size: 13px;
+            color: #000;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .date {
+            font-size: 12px;
+            color: #666;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+        
+        .description {
+            font-size: 13px;
+            line-height: 1.6;
+            color: #444;
+            font-weight: 300;
+        }
+        
+        .education-item {
+            margin-bottom: 20px;
+            page-break-inside: avoid;
+        }
+        
+        .degree {
+            font-size: 14px;
+            font-weight: 700;
+            color: #000;
+            margin-bottom: 4px;
+        }
+        
+        .school-line {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 6px;
+            gap: 20px;
+        }
+        
+        .school {
+            font-size: 13px;
+            color: #555;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .details {
+            font-size: 12px;
+            line-height: 1.6;
+            color: #555;
+            font-weight: 300;
+        }
+        
+        .publications {
+            font-size: 12px;
+            line-height: 1.7;
+            color: #444;
+            font-weight: 300;
+        }
+        
+        .publications strong {
+            font-weight: 700;
+            color: #000;
+        }
+        
+        .skills {
+            font-size: 12px;
+            line-height: 1.5;
+            color: #444;
+            font-weight: 300;
+        }
+        
+        .skills strong {
+            font-weight: 700;
+            color: #000;
+        }
+        
+        @media print {
+            body {
+                background: white;
+            }
+            .container {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="name">GABRIELLA BASS</div>
+            <div class="contact">
+                <span>(917) 720.7972</span>
+                <span>gabbibass@gmail.com</span>
+                <span>@gabbibass</span>
+            </div>
+            <div class="bio">
+                I'm an investigative reporter and multimedia journalist with extensive street reporting experience and advanced research skills. I combine traditional journalism skills with cutting-edge technology. Currently pursuing my second master's degree, I'm training in digital and AI technology to enhance storytelling, analytics, and investigative research.
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Experience</h2>
+            
+            <div class="job">
+                <div class="position">Photojournalist and Reporter</div>
+                <div class="company-line">
+                    <div class="company">New York Post, New York City</div>
+                    <div class="date">2011–Present</div>
+                </div>
+                <div class="description">
+                    Worked on the general news desk for 15 years. Covered both local and national stories such as January 6, the Baltimore riots, court cases like the Trump trials, Sean "Diddy" Combs, 3 mayoral administrations and 4 presidencies. This includes breaking news, features, human interest, politics, real estate, courts, and crime.
+                </div>
+            </div>
+            
+            <div class="job">
+                <div class="position">Photo Editor</div>
+                <div class="company-line">
+                    <div class="company">New York Daily News, New York City</div>
+                    <div class="date">2010–2011</div>
+                </div>
+                <div class="description">
+                    Moved from intern to fulltime position as a photo editor on the news desk. The work revolved around moving print content to digital, and increasing SEO and examining analytics.
+                </div>
+            </div>
+            
+            <div class="job">
+                <div class="position">Photographer</div>
+                <div class="company-line">
+                    <div class="company">Independent Contractor, New York City</div>
+                    <div class="date">2003–Present</div>
+                </div>
+                <div class="description">
+                    News, features, commercial, architecture, fashion, portraits and contract work.
+                </div>
+            </div>
+            
+            <div class="publications">
+                <strong>Contributed to Publications:</strong> New York Daily News, New York Post, New York Times, Rolling Stone, Washington Post, Daily Mail, Fox News, CNN, MSN, Bloomberg, Vox, HuffPost, Boston Globe, Reuters, NBC, Ann Arbor Observer
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Education</h2>
+            
+            <div class="education-item">
+                <div class="degree">MA Investigative Data Journalism</div>
+                <div class="school-line">
+                    <div class="school">Craig Newmark Graduate School of Journalism, CUNY</div>
+                    <div class="date">Expected June 2026</div>
+                </div>
+                <div class="details">Concentration in Business and Economics, Investigative Reporting and Data Journalism.</div>
+            </div>
+            
+            <div class="education-item">
+                <div class="degree">MA Art Politics</div>
+                <div class="school-line">
+                    <div class="school">New York University, New York, NY</div>
+                    <div class="date">May 2010</div>
+                </div>
+                <div class="details">Multimedia journalism with the Journalism School Studio 20 program. The program ran the New York Times hyperlocal site. Awarded the Kit C. King Graduate Scholarship from The National Press Photographers Association 2009.</div>
+            </div>
+            
+            <div class="education-item">
+                <div class="degree">BFA in Photography</div>
+                <div class="school-line">
+                    <div class="school">Rhode Island School of Design, Providence RI</div>
+                    <div class="date">May 2001</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills">
+                <strong>Software:</strong> Adobe Suites (Photoshop, Premiere, After Effects), Basic Python, HTML, CSS, Microsoft 365 (Word, Excel), Pro Tool, Hijack<br>
+                <strong>Equipment:</strong> Range of DSLR and video cameras, lighting equipment, drones, single engine planes<br>
+                <strong>Research Tools:</strong> Pacer, LexisNexis, court and criminal databases<br>
+                <strong>Memberships:</strong> IRE, NPPA, NICAR, NYPPA
+            </div>
+        </div>
+    </div>
+</body>
+</html>
